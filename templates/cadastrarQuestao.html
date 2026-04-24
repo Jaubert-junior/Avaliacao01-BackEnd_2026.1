@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Aleatório</title>
+</head>
+<body>
+
+<form action="/cadastrarQuestao" method="POST">
+    <label for="pergunta">Pergunta:</label><br>
+    <input type="text" id="pergunta" name="pergunta" ><br>
+
+    <label for="lname">Alternativa A</label><br>
+    <input type="text" id="A" name="alternativaA"><br>
+
+    <label for="lname">Alternativa B</label><br>
+    <input type="text" id="B" name="alternativaB"><br>
+
+    <label for="lname">Alternativa C</label><br>
+    <input type="text" id="C" name="alternativaC"><br>
+
+    <label for="resposta_correta">Alternativa Correta:</label>
+    <select id="resposta_correta" name="resposta_certa">
+        <option value="A">Alternativa A</option>
+        <option value="B">Alternativa B</option>
+        <option value="C">Alternativa C</option>
+    </select>
+
+  <input type="submit" value="Enviar">
+</form>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Aleatório</title>
+</head>
+<body>
+
+<form action="/editarQuestao" method="POST">
+    
+    <input type="hidden" name="id_questao" value="{{ id_questao }}">
+
+    <label for="pergunta">Pergunta:</label><br>
+    <input type="text" id="pergunta" name="pergunta" value="{{context.pergunta}}"><br>
+
+    <label for="lname">Alternativa A</label><br>
+    <input type="text" id="A" name="alternativaA" value="{{context.alternativaA}}"><br>
+
+    <label for="lname">Alternativa B</label><br>
+    <input type="text" id="B" name="alternativaB" value="{{context.alternativaB}}"><br>
+
+    <label for="lname">Alternativa C</label><br>
+    <input type="text" id="C" name="alternativaC" value="{{context.alternativaC}}"><br>
+
+    <label for="resposta_correta">Alternativa Correta:</label>
+    <select id="resposta_correta" name="resposta_certa">
+        <option value="A">Alternativa A</option>
+        <option value="B">Alternativa B</option>
+        <option value="C">Alternativa C</option>
+    </select>
+
+  <input type="submit" value="Editar Questão">
+</form>
+
+</body>
+</html>

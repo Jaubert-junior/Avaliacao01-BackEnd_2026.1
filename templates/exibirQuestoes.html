@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Exibir de Questões</h1>
+    <ul>
+        {% for questao in context %}
+    <li>
+        <form action="/alterarLista" method="POST">
+            <p><strong>Questão {{ loop.index }}:</strong> {{ questao.pergunta }}</p>
+            <p>Resposta Correta: {{ questao.respostaCorreta }}</p>
+            
+            <input type="hidden" name="id_questao" value="{{ loop.index0 }}">
+            
+            <button type="submit" value="deletar" name="acao">Deletar</button>
+            <button type="submit" value="editar" name="acao">Editar</button>
+        </form>
+    </li>
+    <hr>
+    {% endfor %}
+    </ul>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Jogo</h1>
+    <div>
+        <form action="/jogo">
+        <div>
+            <p>Questão: {{context.perguntaAtual.pergunta}}</p>
+        </div>
+        <div>
+            <p>Alternativa A: {{context.perguntaAtual.alternativaA}}</p>
+            <p>Alternativa B: {{context.perguntaAtual.alternativaB}}</p>
+            <p>Alternativa C: {{context.perguntaAtual.alternativaC}}</p>
+        <div>
+            <p>
+            Resposta:
+            <select name="resposta" id="resposta">
+                <option value="A">A</option>
+                <option value="B">B</option>
+                <option value="C">C</option>
+            </select>
+            </p>
+        </div>
+        <div>
+            <input type="submit" value="responder">
+        </div>
+        <div>
+            <p>Acertos: {{context.acertos}}</p>
+            <p>Erros: {{context.erros}}</p>
+        </form>
+    </div>
+</body>
+</html>
