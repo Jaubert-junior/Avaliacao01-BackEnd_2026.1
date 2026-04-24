@@ -45,10 +45,9 @@ def jogar():
 
     contexto = {
         "perguntaAtual": questao_sorteada,
-        "acertos": 0, # Por enquanto, começará em 0
-        "erros": 0    # Por enquanto, começará em 0
+        "acertos": 0, 
+        "erros": 0    
     }
-    # 4. Envia os dados para a tela
     return render_template('jogo.html', context=contexto)
 
 
